@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "server": {
+      "command": "python",
+      "args": [
+        "-u",
+        "${PLUGIN_ROOT}/server/main.py",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

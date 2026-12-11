@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SkillDeck — skills.sh Visual Manager</title>
+  <style>/*__INLINE_CSS__*/</style>
+</head>
+<body>
+  <div class="sd-shell">
+    <header class="sd-topbar">
+      <div class="sd-brand">
+        <span class="sd-brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 256 256" fill="none">
+            <path d="M58 84C58 77.4 63.4 72 70 72H186C192.6 72 198 77.4 198 84V104H58V84Z" fill="#4D84FF"/>
+            <rect x="44" y="98" width="168" height="110" rx="22" fill="#F6F8FA"/>
+            <path d="M76 136L98 153L76 170" stroke="#141B24" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="112" y1="170" x2="146" y2="170" stroke="#1B56F5" stroke-width="16" stroke-linecap="round"/>
+            <circle cx="178" cy="130" r="13" fill="#14B87A"/>
+          </svg>
+        </span>
+        <span class="sd-brand-title">SkillDeck</span>
+        <span class="sd-status-dot" title="skills.sh public registry"></span>
+      </div>
+
+      <div class="sd-search-wrap">
+        <svg class="sd-search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="8.5" cy="8.5" r="5.5"></circle>
+          <line x1="12.6" y1="12.6" x2="17" y2="17" stroke-linecap="round"></line>
+        </svg>
+        <input id="sd-search-input" class="sd-search-input" type="text" autocomplete="off" spellcheck="false" />
+        <span id="sd-search-kbd" class="sd-search-kbd">/</span>
+        <button id="sd-search-clear" class="sd-search-clear" type="button" hidden aria-label="Clear">✕</button>
+      </div>
+
+      <div class="sd-controls">
+        <div class="sd-tabs" role="tablist">
+          <button id="tab-discover" class="sd-tab active" type="button" role="tab"></button>
+          <button id="tab-installed" class="sd-tab" type="button" role="tab"></button>
+        </div>
+        <button id="btn-refresh" class="sd-icon-btn" type="button" aria-label="Refresh">↻</button>
+        <button id="btn-lang" class="sd-icon-btn" type="button">EN</button>
+      </div>
+    </header>
+
+    <nav id="sd-filter-bar" class="sd-filter-bar" aria-label="Skill categories"></nav>
+
+    <main id="sd-workspace" class="sd-workspace">
+      <section class="sd-ledger-col" aria-label="Skills list">
+        <div class="sd-ledger-header">
+          <span id="sd-col-left-label"></span>
+          <span id="sd-col-right-label"></span>
+        </div>
+        <ul id="sd-ledger-list" class="sd-ledger-list"></ul>
+      </section>
+
+      <section class="sd-inspector-col" aria-label="Skill inspector">
+        <div class="sd-back-bar">
+          <button id="btn-mobile-back" class="sd-icon-btn" type="button"></button>
+        </div>
+        <div id="sd-inspector-content"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="sd-toast" class="sd-toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module">
+/*__INLINE_JS__*/
+  </script>
+</body>
+</html>

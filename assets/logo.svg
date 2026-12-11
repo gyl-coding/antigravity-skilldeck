@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none">
+  <rect x="24" y="24" width="208" height="208" rx="44" fill="#141B24"/>
+  <rect x="28" y="28" width="200" height="200" rx="40" stroke="#2D3B4E" stroke-width="4"/>
+  <!-- Top cartridge tab -->
+  <path d="M68 62C68 55.3726 73.3726 50 80 50H176C182.627 50 188 55.3726 188 62V80H68V62Z" fill="#2A3950"/>
+  <!-- Middle cartridge tab -->
+  <path d="M58 88C58 81.3726 63.3726 76 70 76H186C192.627 76 198 81.3726 198 88V108H58V88Z" fill="#1B56F5"/>
+  <!-- Front deck body -->
+  <rect x="48" y="102" width="160" height="104" rx="20" fill="#F6F8FA"/>
+  <!-- Terminal prompt / skill glyph ">_" & active emerald LED -->
+  <path d="M76 138L96 154L76 170" stroke="#141B24" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="108" y1="170" x2="140" y2="170" stroke="#1B56F5" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="176" cy="132" r="10" fill="#14B87A"/>
+</svg>

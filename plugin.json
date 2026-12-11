@@ -1,0 +1,15 @@
+{
+  "name": "skilldeck",
+  "displayName": "SkillDeck",
+  "version": "0.1.0",
+  "description": "Visual skills.sh registry browser and local Agent Skills manager for Google Antigravity — search the leaderboard, inspect SKILL.md budgets, and install or remove skills in one click without API keys.",
+  "logo": "assets/logo.svg",
+  "author": "gyl-coding",
+  "homepage": "https://github.com/gyl-coding/antigravity-skilldeck",
+  "repository": "https://github.com/gyl-coding/antigravity-skilldeck",
+  "suggestedPrompts": [
+    "Open SkillDeck to browse the skills.sh leaderboard",
+    "Open SkillDeck and search for frontend or React skills",
+    "Show my locally installed Agent Skills in SkillDeck"
+  ]
+}
